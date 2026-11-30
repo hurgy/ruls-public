@@ -1,0 +1,21 @@
+# Apple iOS / iPadOS / macOS 系统更新屏蔽规则 (Clash / Mihomo 通用格式)
+# 仅拦截系统 OTA / macOS 软件更新检测与下载，不影响 Apple ID 登录、iCloud 及 App Store 正常使用
+
+payload:
+  # --- iOS / iPadOS 核心更新域名 ---
+  - DOMAIN,mesu.apple.com
+  - DOMAIN,gdmf.apple.com
+  - DOMAIN,appldnld.apple.com
+  - DOMAIN,xp.apple.com
+
+  # --- macOS 核心软件更新域名 ---
+  - DOMAIN,swscan.apple.com
+  - DOMAIN,swquery.apple.com
+  - DOMAIN,swdownload.apple.com
+  - DOMAIN,swcdn.apple.com
+  - DOMAIN,swdist.apple.com
+  - DOMAIN,updates-http.cdn-apple.com
+  - DOMAIN,updates.cdn-apple.com
+
+  # --- 安全响应 / 后台系统数据文件更新 (按需启用，默认注释以免误拦必要安全补丁) ---
+  # - DOMAIN,gs.apple.com
