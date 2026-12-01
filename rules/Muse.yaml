@@ -1,0 +1,24 @@
+# Meta Muse 专用分流规则（兼顾防 IP 跳变与社交主站隔离）
+payload:
+  # === 1. Muse 与 Meta AI 核心业务 ===
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,ecto1usercontent.com
+  - DOMAIN,hatch.ecto1.ai
+  - DOMAIN,node.hatch.one
+
+  # === 2. Meta 账号中心与鉴权依赖 ===
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN,connect.facebook.net
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,fbsbx.com
+
+  # === 3. OHTTP 隐私网关与通信中继 ===
+  - DOMAIN,meta.privacy-gateway.cloudflare.com
+  - DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+  - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+  - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
