@@ -943,7 +943,8 @@
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "60m",
-      "tolerance": 60
+      "tolerance": 60,
+      "idle_timeout": "60m"
     },
     {
       "type": "selector",
