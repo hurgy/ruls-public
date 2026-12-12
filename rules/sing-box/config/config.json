@@ -98,7 +98,7 @@
     {
       "type": "mixed",
       "tag": "mixed-in",
-      "listen": "0.0.0.0",
+      "listen": "127.0.0.1",
       "listen_port": 7890
     }
   ],
@@ -138,7 +138,8 @@
         "美国家宽故转",
         "美国自动",
         "美国家宽自动"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -161,7 +162,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -184,7 +186,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -207,7 +210,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -230,7 +234,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -253,7 +258,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -276,7 +282,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -299,7 +306,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -322,7 +330,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -345,7 +354,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -368,7 +378,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -391,7 +402,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -414,7 +426,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -437,7 +450,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -460,7 +474,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -483,7 +498,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -506,7 +522,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -529,7 +546,8 @@
         "台湾家宽故转",
         "日本家宽故转",
         "狮城家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -552,7 +570,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -575,7 +594,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -598,7 +618,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -621,7 +642,8 @@
         "日本家宽故转",
         "狮城家宽故转",
         "美国家宽故转"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -630,7 +652,8 @@
         "Emby节点",
         "默认代理",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -639,7 +662,8 @@
         "默认代理",
         "直连",
         "Emby节点"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -647,7 +671,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -655,7 +680,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -663,7 +689,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -671,7 +698,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -679,7 +707,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -687,7 +716,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -695,7 +725,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -703,7 +734,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -711,7 +743,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "selector",
@@ -719,7 +752,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "urltest",
@@ -728,7 +762,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -738,7 +772,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -748,7 +782,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -758,7 +792,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -768,7 +802,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -778,7 +812,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -788,7 +822,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -798,7 +832,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -808,7 +842,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -818,7 +852,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 0
     },
     {
@@ -828,7 +862,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -838,7 +872,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -848,7 +882,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -858,7 +892,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -868,7 +902,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -878,7 +912,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -888,7 +922,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -898,7 +932,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -908,7 +942,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -918,7 +952,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 60
     },
     {
@@ -928,7 +962,7 @@
         "节点占位-请替换"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "5m",
+      "interval": "15m",
       "tolerance": 50
     },
     {
@@ -948,7 +982,8 @@
       "outbounds": [
         "节点占位-请替换",
         "直连"
-      ]
+      ],
+      "interrupt_exist_connections": true
     },
     {
       "type": "socks",
@@ -1422,7 +1457,7 @@
       "store_fakeip": true
     },
     "clash_api": {
-      "external_controller": "0.0.0.0:9090",
+      "external_controller": "127.0.0.1:9090",
       "external_ui": "ui",
       "external_ui_download_url": "https://gh-proxy.com/https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip",
       "secret": ""
