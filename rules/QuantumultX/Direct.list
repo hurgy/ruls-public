@@ -1,5 +1,6 @@
 # Auto-generated from rules/Direct.yaml by scripts/convert_sing_box.py
 # Do not edit manually; edit the YAML source instead.
+# sync test 2026-12-12
 host-suffix, ycoo.net, direct  # 书源
 host-suffix, wcloud.me, direct  # 机场
 host-suffix, logi.com, direct
