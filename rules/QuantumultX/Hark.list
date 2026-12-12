@@ -1,5 +1,7 @@
-# Hark Pro
+# Auto-generated from rules/Hark.yaml by scripts/convert_sing_box.py
+# Do not edit manually; edit the YAML source instead.
+# Hark Pro 分流规则
 # 更新时间：2026-11-05
-
-HOST-SUFFIX,hark.com, proxy
-HOST-SUFFIX,hark.ai, proxy
+# 用途：强制 Hark 相关域名走代理
+host-suffix, hark.com, proxy
+host-suffix, hark.ai, proxy

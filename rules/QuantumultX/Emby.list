@@ -1,3 +1,5 @@
+# Auto-generated from rules/Emby.yaml by scripts/convert_sing_box.py
+# Do not edit manually; edit the YAML source instead.
 host-suffix, 111449.xyz, proxy
 host-suffix, mobaiemby.site, proxy
 host-suffix, sadchicktv.com, proxy

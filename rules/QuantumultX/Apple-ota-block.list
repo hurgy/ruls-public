@@ -1,0 +1,18 @@
+# Auto-generated from rules/Apple-ota-block.yaml by scripts/convert_sing_box.py
+# Do not edit manually; edit the YAML source instead.
+# Apple iOS / iPadOS / macOS 系统更新屏蔽规则 (Clash / Mihomo 通用格式)
+# 仅拦截系统 OTA / macOS 软件更新检测与下载，不影响 Apple ID 登录、iCloud 及 App Store 正常使用
+# --- iOS / iPadOS 核心更新域名 ---
+host, mesu.apple.com, reject
+host, gdmf.apple.com, reject
+host, appldnld.apple.com, reject
+host, xp.apple.com, reject
+# --- macOS 核心软件更新域名 ---
+host, swscan.apple.com, reject
+host, swquery.apple.com, reject
+host, swdownload.apple.com, reject
+host, swcdn.apple.com, reject
+host, swdist.apple.com, reject
+host, updates-http.cdn-apple.com, reject
+host, updates.cdn-apple.com, reject
+# --- 安全响应 / 后台系统数据文件更新 (按需启用，默认注释以免误拦必要安全补丁) ---
