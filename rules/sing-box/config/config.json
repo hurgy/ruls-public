@@ -1,0 +1,1515 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "https",
+        "tag": "dns-cn",
+        "server": "dns.alidns.com",
+        "path": "/dns-query",
+        "detour": "直连",
+        "domain_resolver": "dns-bootstrap"
+      },
+      {
+        "type": "https",
+        "tag": "dns-cn-backup",
+        "server": "doh.pub",
+        "path": "/dns-query",
+        "detour": "直连",
+        "domain_resolver": "dns-bootstrap"
+      },
+      {
+        "type": "https",
+        "tag": "dns-proxy",
+        "server": "8.8.8.8",
+        "path": "/dns-query",
+        "detour": "默认代理",
+        "tls": {
+          "server_name": "dns.google"
+        }
+      },
+      {
+        "type": "https",
+        "tag": "dns-proxy-backup",
+        "server": "cloudflare-dns.com",
+        "path": "/dns-query",
+        "detour": "默认代理",
+        "domain_resolver": "dns-cn"
+      },
+      {
+        "type": "udp",
+        "tag": "dns-bootstrap",
+        "server": "223.5.5.5",
+        "detour": "直连"
+      },
+      {
+        "type": "fakeip",
+        "tag": "dns-fakeip",
+        "inet4_range": "198.18.0.0/15"
+      }
+    ],
+    "rules": [
+      {
+        "query_type": [
+          "HTTPS"
+        ],
+        "action": "reject"
+      },
+      {
+        "domain_suffix": [
+          "lan",
+          "local"
+        ],
+        "server": "dns-cn"
+      },
+      {
+        "rule_set": [
+          "private_domain",
+          "applecn_domain",
+          "microsoftcn_domain",
+          "steamcn_domain",
+          "cn_domain"
+        ],
+        "server": "dns-cn"
+      },
+      {
+        "query_type": [
+          "A",
+          "AAAA"
+        ],
+        "server": "dns-fakeip"
+      }
+    ],
+    "final": "dns-proxy",
+    "strategy": "ipv4_only",
+    "independent_cache": true
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "mtu": 9000,
+      "auto_route": true,
+      "strict_route": true,
+      "stack": "mixed"
+    },
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "0.0.0.0",
+      "listen_port": 7890
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "默认代理",
+      "outbounds": [
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "香港故转",
+        "香港家宽故转",
+        "香港自动",
+        "香港家宽自动",
+        "台湾节点",
+        "台湾家宽节点",
+        "台湾故转",
+        "台湾家宽故转",
+        "台湾自动",
+        "台湾家宽自动",
+        "日本节点",
+        "日本家宽节点",
+        "日本故转",
+        "日本家宽故转",
+        "日本自动",
+        "日本家宽自动",
+        "狮城节点",
+        "狮城家宽节点",
+        "狮城故转",
+        "狮城家宽故转",
+        "狮城自动",
+        "狮城家宽自动",
+        "美国节点",
+        "美国家宽节点",
+        "美国故转",
+        "美国家宽故转",
+        "美国自动",
+        "美国家宽自动"
+      ],
+      "default": "香港家宽节点"
+    },
+    {
+      "type": "selector",
+      "tag": "Telegram",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Twitter",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "YouTube",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Gemini",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Google",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "ChatGPT",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Hark",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "GitHub",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "TikTok",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Facebook",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Whatsapp",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Spotify",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Instagram",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "OneDrive",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Microsoft",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "NETFLIX",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "PayPal",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Steam",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Apple",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Epic",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Muse",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "香港节点",
+        "香港家宽节点",
+        "台湾节点",
+        "台湾家宽节点",
+        "日本节点",
+        "日本家宽节点",
+        "狮城节点",
+        "狮城家宽节点",
+        "美国节点",
+        "美国家宽节点",
+        "香港家宽故转",
+        "台湾家宽故转",
+        "日本家宽故转",
+        "狮城家宽故转",
+        "美国家宽故转"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "Emby",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "Emby节点"
+      ],
+      "default": "Emby节点"
+    },
+    {
+      "type": "selector",
+      "tag": "🐟 漏网之鱼",
+      "outbounds": [
+        "默认代理",
+        "直连",
+        "Emby节点"
+      ],
+      "default": "默认代理"
+    },
+    {
+      "type": "selector",
+      "tag": "香港节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "香港家宽节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "台湾节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "台湾家宽节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "日本节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "日本家宽节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "狮城节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "狮城家宽节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "美国节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "selector",
+      "tag": "美国家宽节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "urltest",
+      "tag": "香港故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "香港家宽故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "台湾故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "台湾家宽故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "日本故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "日本家宽故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "狮城故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "狮城家宽故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "美国故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "美国家宽故转",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 0
+    },
+    {
+      "type": "urltest",
+      "tag": "香港自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "香港家宽自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "台湾自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "台湾家宽自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "日本自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "日本家宽自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "狮城自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "狮城家宽自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "美国自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "美国家宽自动",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 60
+    },
+    {
+      "type": "urltest",
+      "tag": "Emby节点",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "自动选择",
+      "outbounds": [
+        "节点占位-请替换"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "60m",
+      "tolerance": 60
+    },
+    {
+      "type": "selector",
+      "tag": "全部节点",
+      "outbounds": [
+        "节点占位-请替换",
+        "直连"
+      ],
+      "default": "节点占位-请替换"
+    },
+    {
+      "type": "socks",
+      "tag": "节点占位-请替换",
+      "server": "127.0.0.1",
+      "server_port": 1080
+    },
+    {
+      "type": "direct",
+      "tag": "直连"
+    },
+    {
+      "type": "block",
+      "tag": "REJECT"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "ads_domain",
+        "outbound": "REJECT"
+      },
+      {
+        "rule_set": "apple_ota_block_domain",
+        "outbound": "REJECT"
+      },
+      {
+        "rule_set": "private_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "applecn_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "direct_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "muse_domain",
+        "outbound": "Muse"
+      },
+      {
+        "rule_set": "telegram_domain",
+        "outbound": "Telegram"
+      },
+      {
+        "rule_set": "twitter_domain",
+        "outbound": "Twitter"
+      },
+      {
+        "rule_set": "youtube_domain",
+        "outbound": "YouTube"
+      },
+      {
+        "rule_set": "facebook_domain",
+        "outbound": "Facebook"
+      },
+      {
+        "rule_set": "whatsapp_domain",
+        "outbound": "Whatsapp"
+      },
+      {
+        "rule_set": "spotify_domain",
+        "outbound": "Spotify"
+      },
+      {
+        "rule_set": "instagram_domain",
+        "outbound": "Instagram"
+      },
+      {
+        "rule_set": "gemini",
+        "outbound": "Gemini"
+      },
+      {
+        "rule_set": "ai",
+        "outbound": "ChatGPT"
+      },
+      {
+        "rule_set": "hark_domain",
+        "outbound": "Hark"
+      },
+      {
+        "rule_set": "github_domain",
+        "outbound": "GitHub"
+      },
+      {
+        "rule_set": "tiktok_domain",
+        "outbound": "TikTok"
+      },
+      {
+        "rule_set": "onedrive_domain",
+        "outbound": "OneDrive"
+      },
+      {
+        "rule_set": "microsoftcn_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "microsoft_domain",
+        "outbound": "Microsoft"
+      },
+      {
+        "rule_set": "apple_domain",
+        "outbound": "Apple"
+      },
+      {
+        "rule_set": "netflix_domain",
+        "outbound": "NETFLIX"
+      },
+      {
+        "rule_set": "paypal_domain",
+        "outbound": "PayPal"
+      },
+      {
+        "rule_set": "google_domain",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": "emby_domain",
+        "outbound": "Emby"
+      },
+      {
+        "rule_set": "proxy_domain",
+        "outbound": "默认代理"
+      },
+      {
+        "rule_set": "epic_domain",
+        "outbound": "Epic"
+      },
+      {
+        "rule_set": "apple_ip",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "netflix_ip",
+        "outbound": "NETFLIX"
+      },
+      {
+        "rule_set": "telegram_ip",
+        "outbound": "Telegram"
+      },
+      {
+        "rule_set": "twitter_ip",
+        "outbound": "Twitter"
+      },
+      {
+        "rule_set": "facebook_ip",
+        "outbound": "Facebook"
+      },
+      {
+        "rule_set": "google_ip",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": "steamcn_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "steam_domain",
+        "outbound": "Steam"
+      },
+      {
+        "rule_set": "geolocation-!cn",
+        "outbound": "默认代理"
+      },
+      {
+        "rule_set": "cn_domain",
+        "outbound": "直连"
+      },
+      {
+        "rule_set": "cn_ip",
+        "outbound": "直连"
+      }
+    ],
+    "rule_set": [
+      {
+        "tag": "private_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/private.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "telegram_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "twitter_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/twitter.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "ai",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-!cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "gemini",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "facebook_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/facebook.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "youtube_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/youtube.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "whatsapp_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/whatsapp.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "spotify_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/spotify.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "instagram_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/instagram.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "google_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "github_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "netflix_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/netflix.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "paypal_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/paypal.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "onedrive_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/onedrive.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "microsoftcn_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft@cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "microsoft_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "apple_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "applecn_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple@cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "tiktok_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/tiktok.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "geolocation-!cn",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-!cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "steamcn_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam@cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "steam_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "ads_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ads-all.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "epic_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/epicgames.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "cn_domain",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "private_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/private.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "cn_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "google_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/google.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "telegram_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "twitter_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/twitter.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "facebook_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/facebook.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "netflix_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "apple_ip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/apple.srs",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "emby_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Emby.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "proxy_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Proxy.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "direct_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Direct.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "hark_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Hark.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "muse_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Muse.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      },
+      {
+        "tag": "apple_ota_block_domain",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Apple-ota-block.json",
+        "download_detour": "直连",
+        "update_interval": "1d"
+      }
+    ],
+    "final": "🐟 漏网之鱼",
+    "auto_detect_interface": true,
+    "default_domain_resolver": "dns-cn"
+  },
+  "experimental": {
+    "cache_file": {
+      "enabled": true,
+      "store_fakeip": true
+    },
+    "clash_api": {
+      "external_controller": "0.0.0.0:9090",
+      "external_ui": "ui",
+      "external_ui_download_url": "https://gh-proxy.com/https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip",
+      "external_ui_download_detour": "直连",
+      "secret": ""
+    }
+  }
+}
