@@ -1,0 +1,33 @@
+name: Sync sing-box rule-sets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "rules/*.yaml"
+      - "scripts/convert_sing_box.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python3 scripts/convert_sing_box.py
+      - name: Commit regenerated rule-sets
+        run: |
+          git add rules/sing-box
+          if git diff --cached --quiet -- rules/sing-box; then
+            echo "sing-box rule-sets already in sync"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync sing-box rule-sets from Clash YAML"
+          git push
