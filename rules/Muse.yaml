@@ -1,4 +1,5 @@
 # Meta Muse 专用分流规则（兼顾防 IP 跳变与社交主站隔离）
+# quantumultx-policy: Proxy
 payload:
   # === 1. Muse 与 Meta AI 核心业务 ===
   - DOMAIN-SUFFIX,muse.ai
