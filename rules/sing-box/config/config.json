@@ -1067,6 +1067,12 @@
         "outbound": "Apple"
       },
       {
+        "ip_cidr": [
+          "17.0.0.0/8"
+        ],
+        "outbound": "直连"
+      },
+      {
         "rule_set": "netflix_domain",
         "outbound": "NETFLIX"
       },
