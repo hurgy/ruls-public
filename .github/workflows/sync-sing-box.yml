@@ -22,8 +22,8 @@ jobs:
       - run: python3 scripts/convert_sing_box.py
       - name: Commit regenerated rule-sets
         run: |
-          git add rules/sing-box
-          if git diff --cached --quiet -- rules/sing-box; then
+          git add rules/sing-box rules/QuantumultX
+          if git diff --cached --quiet -- rules/sing-box rules/QuantumultX; then
             echo "sing-box rule-sets already in sync"
             exit 0
           fi
