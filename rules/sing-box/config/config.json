@@ -68,7 +68,8 @@
           "applecn_domain",
           "microsoftcn_domain",
           "steamcn_domain",
-          "cn_domain"
+          "cn_domain",
+          "direct_domain"
         ],
         "server": "dns-cn"
       },
