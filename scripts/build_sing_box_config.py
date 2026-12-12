@@ -271,8 +271,8 @@ def main() -> None:
                 print(f"warning: {o['tag']} 没有匹配节点，暂用直连", file=sys.stderr)
             extra = ["直连"] if o["type"] == "selector" and "直连" not in members else []
             o = {**o, "outbounds": members + extra}
-            if o.get("default") not in o["outbounds"]:
-                o["default"] = o["outbounds"][0]
+            o.pop("default", None)  # older cores reject selector.default; first member is the default
+        o.pop("default", None)
         outbounds.append(o)
     outbounds.extend(n["outbound"] for n in nodes)
     config["outbounds"] = outbounds
