@@ -1092,10 +1092,6 @@
         "outbound": "Epic"
       },
       {
-        "rule_set": "apple_ip",
-        "outbound": "直连"
-      },
-      {
         "rule_set": "netflix_ip",
         "outbound": "NETFLIX"
       },
@@ -1366,13 +1362,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.srs",
-        "update_interval": "1d"
-      },
-      {
-        "tag": "apple_ip",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/apple.srs",
         "update_interval": "1d"
       },
       {
