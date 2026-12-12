@@ -214,7 +214,14 @@ def main() -> None:
     nodes: list[dict] = []  # {provider, name, tag, type, outbound}
     seen: set[str] = set()
     for provider, url in subs.items():
-        data = yaml.safe_load(fetch(url)) or {}
+        if not url:
+            continue
+        try:
+            text = fetch(url)
+        except Exception as e:  # e.g. Cloudflare bot wall: keep other providers
+            print(f"warning: {provider} 拉取失败 ({e})，跳过", file=sys.stderr)
+            continue
+        data = yaml.safe_load(text) or {}
         proxies = data.get("proxies") or []
         count = 0
         for p in proxies:
@@ -233,6 +240,8 @@ def main() -> None:
             count += 1
         print(f"{provider}: {count} 个节点")
 
+    if not nodes:
+        sys.exit("所有订阅都拉取失败，没有可用节点")
     active = [n for n in nodes if n["provider"] in ACTIVE_PROVIDERS] or nodes
     emby_pool = [n for n in nodes if n["provider"] in EMBY_PROVIDERS]
     emby = [n["tag"] for n in emby_pool
