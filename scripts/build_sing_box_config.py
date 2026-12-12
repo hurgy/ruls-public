@@ -260,7 +260,8 @@ def main() -> None:
             members = groups[o["tag"]] or ["直连"]
             if not groups[o["tag"]]:
                 print(f"warning: {o['tag']} 没有匹配节点，暂用直连", file=sys.stderr)
-            o = {**o, "outbounds": members + (["直连"] if o["type"] == "selector" else [])}
+            extra = ["直连"] if o["type"] == "selector" and "直连" not in members else []
+            o = {**o, "outbounds": members + extra}
             if o.get("default") not in o["outbounds"]:
                 o["default"] = o["outbounds"][0]
         outbounds.append(o)
