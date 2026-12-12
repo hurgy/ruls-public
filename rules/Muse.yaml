@@ -5,17 +5,21 @@ payload:
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,museai.com
   - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,ecto1usercontent.com
-  - DOMAIN,hatch.ecto1.ai
+  - DOMAIN-SUFFIX,ecto1.ai
   - DOMAIN,node.hatch.one
 
   # === 2. Meta 账号中心与鉴权依赖 ===
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,atmeta.com
   - DOMAIN,connect.facebook.net
+  - DOMAIN,graph.facebook.com
+  - DOMAIN,b-graph.facebook.com
   - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,fbsbx.com
 
   # === 3. OHTTP 隐私网关与通信中继 ===
