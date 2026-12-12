@@ -24,7 +24,7 @@
         "tag": "dns-proxy",
         "server": "8.8.8.8",
         "path": "/dns-query",
-        "detour": "默认代理",
+        "detour": "🚀 默认代理",
         "tls": {
           "server_name": "dns.google"
         }
@@ -34,7 +34,7 @@
         "tag": "dns-proxy-backup",
         "server": "cloudflare-dns.com",
         "path": "/dns-query",
-        "detour": "默认代理",
+        "detour": "🚀 默认代理",
         "domain_resolver": "dns-cn"
       },
       {
@@ -105,7 +105,7 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "默认代理",
+      "tag": "🚀 默认代理",
       "outbounds": [
         "台湾家宽节点",
         "直连",
@@ -143,10 +143,10 @@
     },
     {
       "type": "selector",
-      "tag": "Telegram",
+      "tag": "✈️ Telegram",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -167,10 +167,10 @@
     },
     {
       "type": "selector",
-      "tag": "Twitter",
+      "tag": "🐦 Twitter",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -191,10 +191,10 @@
     },
     {
       "type": "selector",
-      "tag": "YouTube",
+      "tag": "📺 YouTube",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -215,10 +215,10 @@
     },
     {
       "type": "selector",
-      "tag": "Gemini",
+      "tag": "✨ Gemini",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -239,10 +239,10 @@
     },
     {
       "type": "selector",
-      "tag": "Google",
+      "tag": "🔍 Google",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -263,10 +263,10 @@
     },
     {
       "type": "selector",
-      "tag": "ChatGPT",
+      "tag": "🤖 ChatGPT",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -287,10 +287,10 @@
     },
     {
       "type": "selector",
-      "tag": "Hark",
+      "tag": "🦉 Hark",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -311,10 +311,10 @@
     },
     {
       "type": "selector",
-      "tag": "GitHub",
+      "tag": "🐙 GitHub",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -335,10 +335,10 @@
     },
     {
       "type": "selector",
-      "tag": "TikTok",
+      "tag": "🎵 TikTok",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -359,10 +359,10 @@
     },
     {
       "type": "selector",
-      "tag": "Facebook",
+      "tag": "📘 Facebook",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -383,10 +383,10 @@
     },
     {
       "type": "selector",
-      "tag": "Whatsapp",
+      "tag": "💬 Whatsapp",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -407,10 +407,10 @@
     },
     {
       "type": "selector",
-      "tag": "Spotify",
+      "tag": "🎧 Spotify",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -431,10 +431,10 @@
     },
     {
       "type": "selector",
-      "tag": "Instagram",
+      "tag": "📷 Instagram",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -455,10 +455,10 @@
     },
     {
       "type": "selector",
-      "tag": "OneDrive",
+      "tag": "☁️ OneDrive",
       "outbounds": [
         "直连",
-        "默认代理",
+        "🚀 默认代理",
         "香港节点",
         "香港家宽节点",
         "台湾节点",
@@ -479,10 +479,10 @@
     },
     {
       "type": "selector",
-      "tag": "Microsoft",
+      "tag": "🪟 Microsoft",
       "outbounds": [
         "直连",
-        "默认代理",
+        "🚀 默认代理",
         "香港节点",
         "香港家宽节点",
         "台湾节点",
@@ -503,10 +503,10 @@
     },
     {
       "type": "selector",
-      "tag": "NETFLIX",
+      "tag": "🎬 NETFLIX",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -527,10 +527,10 @@
     },
     {
       "type": "selector",
-      "tag": "PayPal",
+      "tag": "💳 PayPal",
       "outbounds": [
         "美国家宽故转",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -551,10 +551,10 @@
     },
     {
       "type": "selector",
-      "tag": "Steam",
+      "tag": "🎮 Steam",
       "outbounds": [
         "香港家宽故转",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -575,10 +575,10 @@
     },
     {
       "type": "selector",
-      "tag": "Apple",
+      "tag": "🍎 Apple",
       "outbounds": [
         "直连",
-        "默认代理",
+        "🚀 默认代理",
         "香港节点",
         "香港家宽节点",
         "台湾节点",
@@ -599,10 +599,10 @@
     },
     {
       "type": "selector",
-      "tag": "Epic",
+      "tag": "🕹️ Epic",
       "outbounds": [
         "直连",
-        "默认代理",
+        "🚀 默认代理",
         "香港节点",
         "香港家宽节点",
         "台湾节点",
@@ -623,10 +623,10 @@
     },
     {
       "type": "selector",
-      "tag": "Muse",
+      "tag": "🌸 Muse",
       "outbounds": [
         "台湾家宽节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "香港节点",
         "香港家宽节点",
@@ -647,10 +647,10 @@
     },
     {
       "type": "selector",
-      "tag": "Emby",
+      "tag": "🍿 Emby",
       "outbounds": [
         "Emby节点",
-        "默认代理",
+        "🚀 默认代理",
         "直连"
       ],
       "interrupt_exist_connections": true
@@ -659,7 +659,7 @@
       "type": "selector",
       "tag": "🐟 漏网之鱼",
       "outbounds": [
-        "默认代理",
+        "🚀 默认代理",
         "直连",
         "Emby节点"
       ],
@@ -1035,59 +1035,59 @@
       },
       {
         "rule_set": "muse_domain",
-        "outbound": "Muse"
+        "outbound": "🌸 Muse"
       },
       {
         "rule_set": "telegram_domain",
-        "outbound": "Telegram"
+        "outbound": "✈️ Telegram"
       },
       {
         "rule_set": "twitter_domain",
-        "outbound": "Twitter"
+        "outbound": "🐦 Twitter"
       },
       {
         "rule_set": "youtube_domain",
-        "outbound": "YouTube"
+        "outbound": "📺 YouTube"
       },
       {
         "rule_set": "facebook_domain",
-        "outbound": "Facebook"
+        "outbound": "📘 Facebook"
       },
       {
         "rule_set": "whatsapp_domain",
-        "outbound": "Whatsapp"
+        "outbound": "💬 Whatsapp"
       },
       {
         "rule_set": "spotify_domain",
-        "outbound": "Spotify"
+        "outbound": "🎧 Spotify"
       },
       {
         "rule_set": "instagram_domain",
-        "outbound": "Instagram"
+        "outbound": "📷 Instagram"
       },
       {
         "rule_set": "gemini",
-        "outbound": "Gemini"
+        "outbound": "✨ Gemini"
       },
       {
         "rule_set": "ai",
-        "outbound": "ChatGPT"
+        "outbound": "🤖 ChatGPT"
       },
       {
         "rule_set": "hark_domain",
-        "outbound": "Hark"
+        "outbound": "🦉 Hark"
       },
       {
         "rule_set": "github_domain",
-        "outbound": "GitHub"
+        "outbound": "🐙 GitHub"
       },
       {
         "rule_set": "tiktok_domain",
-        "outbound": "TikTok"
+        "outbound": "🎵 TikTok"
       },
       {
         "rule_set": "onedrive_domain",
-        "outbound": "OneDrive"
+        "outbound": "☁️ OneDrive"
       },
       {
         "rule_set": "microsoftcn_domain",
@@ -1095,11 +1095,11 @@
       },
       {
         "rule_set": "microsoft_domain",
-        "outbound": "Microsoft"
+        "outbound": "🪟 Microsoft"
       },
       {
         "rule_set": "apple_domain",
-        "outbound": "Apple"
+        "outbound": "🍎 Apple"
       },
       {
         "ip_cidr": [
@@ -1109,47 +1109,47 @@
       },
       {
         "rule_set": "netflix_domain",
-        "outbound": "NETFLIX"
+        "outbound": "🎬 NETFLIX"
       },
       {
         "rule_set": "paypal_domain",
-        "outbound": "PayPal"
+        "outbound": "💳 PayPal"
       },
       {
         "rule_set": "google_domain",
-        "outbound": "Google"
+        "outbound": "🔍 Google"
       },
       {
         "rule_set": "emby_domain",
-        "outbound": "Emby"
+        "outbound": "🍿 Emby"
       },
       {
         "rule_set": "proxy_domain",
-        "outbound": "默认代理"
+        "outbound": "🚀 默认代理"
       },
       {
         "rule_set": "epic_domain",
-        "outbound": "Epic"
+        "outbound": "🕹️ Epic"
       },
       {
         "rule_set": "netflix_ip",
-        "outbound": "NETFLIX"
+        "outbound": "🎬 NETFLIX"
       },
       {
         "rule_set": "telegram_ip",
-        "outbound": "Telegram"
+        "outbound": "✈️ Telegram"
       },
       {
         "rule_set": "twitter_ip",
-        "outbound": "Twitter"
+        "outbound": "🐦 Twitter"
       },
       {
         "rule_set": "facebook_ip",
-        "outbound": "Facebook"
+        "outbound": "📘 Facebook"
       },
       {
         "rule_set": "google_ip",
-        "outbound": "Google"
+        "outbound": "🔍 Google"
       },
       {
         "rule_set": "steamcn_domain",
@@ -1157,11 +1157,11 @@
       },
       {
         "rule_set": "steam_domain",
-        "outbound": "Steam"
+        "outbound": "🎮 Steam"
       },
       {
         "rule_set": "geolocation-!cn",
-        "outbound": "默认代理"
+        "outbound": "🚀 默认代理"
       },
       {
         "rule_set": "cn_domain",
@@ -1467,7 +1467,7 @@
   "http_clients": [
     {
       "tag": "rule-set-download",
-      "detour": "默认代理"
+      "detour": "🚀 默认代理"
     }
   ]
 }
