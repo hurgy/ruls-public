@@ -10,7 +10,6 @@
         "tag": "dns-cn",
         "server": "dns.alidns.com",
         "path": "/dns-query",
-        "detour": "直连",
         "domain_resolver": "dns-bootstrap"
       },
       {
@@ -18,7 +17,6 @@
         "tag": "dns-cn-backup",
         "server": "doh.pub",
         "path": "/dns-query",
-        "detour": "直连",
         "domain_resolver": "dns-bootstrap"
       },
       {
@@ -42,8 +40,7 @@
       {
         "type": "udp",
         "tag": "dns-bootstrap",
-        "server": "223.5.5.5",
-        "detour": "直连"
+        "server": "223.5.5.5"
       },
       {
         "type": "fakeip",
@@ -1145,7 +1142,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/private.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1153,7 +1149,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1161,7 +1156,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/twitter.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1169,7 +1163,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-!cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1177,7 +1170,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1185,7 +1177,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/facebook.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1193,7 +1184,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/youtube.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1201,7 +1191,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/whatsapp.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1209,7 +1198,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/spotify.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1217,7 +1205,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/instagram.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1225,7 +1212,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1233,7 +1219,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1241,7 +1226,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/netflix.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1249,7 +1233,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/paypal.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1257,7 +1240,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/onedrive.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1265,7 +1247,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft@cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1273,7 +1254,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1281,7 +1261,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1289,7 +1268,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple@cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1297,7 +1275,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/tiktok.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1305,7 +1282,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-!cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1313,7 +1289,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam@cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1321,7 +1296,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1329,7 +1303,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ads-all.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1337,7 +1310,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/epicgames.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1345,7 +1317,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1353,7 +1324,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/private.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1361,7 +1331,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1369,7 +1338,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/google.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1377,7 +1345,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1385,7 +1352,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/twitter.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1393,7 +1359,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/facebook.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1401,7 +1366,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1409,7 +1373,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/apple.srs",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1417,7 +1380,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Emby.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1425,7 +1387,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Proxy.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1433,7 +1394,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Direct.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1441,7 +1401,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Hark.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1449,7 +1408,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Muse.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       },
       {
@@ -1457,7 +1415,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://raw.githubusercontent.com/hurgy/ruls-public/main/rules/sing-box/Apple-ota-block.json",
-        "download_detour": "直连",
         "update_interval": "1d"
       }
     ],
@@ -1474,7 +1431,6 @@
       "external_controller": "0.0.0.0:9090",
       "external_ui": "ui",
       "external_ui_download_url": "https://gh-proxy.com/https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip",
-      "external_ui_download_detour": "直连",
       "secret": ""
     }
   }
