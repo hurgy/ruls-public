@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "qichiyu.com",
+        "d.vkr.me",
+        "re0.me",
+        "music.gdstudio.xyz",
+        "xn--9kqz23b19z.com",
+        "kitty.fo",
+        "yfamilys.com",
+        "tgtodrive.top"
+      ]
+    }
+  ]
+}

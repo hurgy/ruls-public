@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "mesu.apple.com",
+        "gdmf.apple.com",
+        "appldnld.apple.com",
+        "xp.apple.com",
+        "swscan.apple.com",
+        "swquery.apple.com",
+        "swdownload.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "updates-http.cdn-apple.com",
+        "updates.cdn-apple.com"
+      ]
+    }
+  ]
+}

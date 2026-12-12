@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "hatch.ecto1.ai",
+        "node.hatch.one",
+        "connect.facebook.net",
+        "meta.privacy-gateway.cloudflare.com",
+        "meta.hpke-keys.privacy-gateway.cloudflare.com",
+        "meta-ohttp-relay-prod.fastly-edge.com",
+        "meta-ohttp-config-prod.fastly-edge.com"
+      ],
+      "domain_suffix": [
+        "muse.ai",
+        "museai.com",
+        "meta.ai",
+        "metaaivm.com",
+        "metaaiusercontent.com",
+        "ecto1usercontent.com",
+        "meta.com",
+        "atmeta.com",
+        "fbcdn.net",
+        "fbsbx.com"
+      ]
+    }
+  ]
+}
