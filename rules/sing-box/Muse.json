@@ -2,15 +2,6 @@
   "version": 1,
   "rules": [
     {
-      "domain": [
-        "hatch.ecto1.ai",
-        "node.hatch.one",
-        "connect.facebook.net",
-        "meta.privacy-gateway.cloudflare.com",
-        "meta.hpke-keys.privacy-gateway.cloudflare.com",
-        "meta-ohttp-relay-prod.fastly-edge.com",
-        "meta-ohttp-config-prod.fastly-edge.com"
-      ],
       "domain_suffix": [
         "muse.ai",
         "museai.com",
@@ -22,6 +13,15 @@
         "atmeta.com",
         "fbcdn.net",
         "fbsbx.com"
+      ],
+      "domain": [
+        "hatch.ecto1.ai",
+        "node.hatch.one",
+        "connect.facebook.net",
+        "meta.privacy-gateway.cloudflare.com",
+        "meta.hpke-keys.privacy-gateway.cloudflare.com",
+        "meta-ohttp-relay-prod.fastly-edge.com",
+        "meta-ohttp-config-prod.fastly-edge.com"
       ]
     }
   ]
