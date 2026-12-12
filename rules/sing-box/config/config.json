@@ -1449,7 +1449,8 @@
     ],
     "final": "🐟 漏网之鱼",
     "auto_detect_interface": true,
-    "default_domain_resolver": "dns-cn"
+    "default_domain_resolver": "dns-cn",
+    "default_http_client": "rule-set-download"
   },
   "experimental": {
     "cache_file": {
@@ -1462,5 +1463,11 @@
       "external_ui_download_url": "https://gh-proxy.com/https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip",
       "secret": ""
     }
-  }
+  },
+  "http_clients": [
+    {
+      "tag": "rule-set-download",
+      "detour": "默认代理"
+    }
+  ]
 }
