@@ -41,3 +41,21 @@ sing-box 本身也没有 Clash 的 proxy-provider / filter 机制，无法按名
 
 `clash_api` 监听 `0.0.0.0:9090` 且 secret 为空、mixed 入站对局域网开放，
 与原 Clash 配置一致；在不可信网络下请改 secret 或改为只监听 127.0.0.1。
+
+## 本地生成完整配置（去掉占位）
+
+仓库根目录的 `scripts/build_sing_box_config.py` 会拉取全部订阅、转换节点、
+按原 Clash 过滤口径分组（地区组用 Wcloud，Emby节点用良心云+极速的 Hysteria2 且排除日本），
+生成没有占位出站的 `config.local.json`：
+
+```bash
+pip install pyyaml
+# 在仓库根目录新建 subscriptions.json（已 gitignore，不要提交）：
+# {"Wcloud": "https://...", "良心云": "https://...", "极速": "https://..."}
+python3 scripts/build_sing_box_config.py
+# 或直接传参：python3 scripts/build_sing_box_config.py --sub Wcloud=https://... --sub 良心云=https://...
+```
+
+支持 ss / vmess / vless / trojan / hysteria / hysteria2 / tuic / anytls / socks5 / http / snell，
+含 ws/grpc/h2 传输、TLS/Reality/uTLS。某个地区组没有匹配节点时会警告并暂用直连。
+更新节点时重跑脚本即可；生成的 `config.local.json` 含凭据，已 gitignore，不要提交。

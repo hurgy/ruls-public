@@ -1,0 +1,3 @@
+# Local subscription URLs and generated config contain credentials — never commit
+subscriptions.json
+config.local.json
